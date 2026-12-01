@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "trained_on": "2026-12-01",
+  "data_range": "2021-01-01 s.d. 2025-02-27",
+  "n_rows": 5559,
+  "test_metrics": {
+    "macro_f1": 0.537,
+    "recall_tidak_sehat": 0.581
+  }
+}
